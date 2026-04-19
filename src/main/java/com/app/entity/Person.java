@@ -3,8 +3,6 @@ package com.app.entity;
 import java.time.LocalDate;
 import java.time.Period;
 
-import com.app.util.DateUtil;
-
 public class Person {
 
     private String name;
@@ -21,10 +19,6 @@ public class Person {
     
     public LocalDate getBirthDate() {
         return birthDate;
-    }
-
-    public String getBirthDateBrazilianFormat() {
-        return DateUtil.formatToBrazilianDate(birthDate);
     }
 
     public int getAge() {

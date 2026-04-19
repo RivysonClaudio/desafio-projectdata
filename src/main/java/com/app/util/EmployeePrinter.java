@@ -25,9 +25,9 @@ public class EmployeePrinter {
         for (Employee emp : employees) {
             System.out.printf(TABLE_FORMAT, 
                 emp.getName(), 
-                emp.getBirthDateBrazilianFormat(), 
+                DateUtil.formatToBrazilianDate(emp.getBirthDate()), 
                 emp.getFunction(), 
-                emp.getSalaryBrazilianFormat()
+                CurrencyUtil.formatToBrazilianCurrency(emp.getSalary())
             );
         }
         footerTable();

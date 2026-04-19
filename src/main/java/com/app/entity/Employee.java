@@ -3,8 +3,6 @@ package com.app.entity;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
-import com.app.util.CurrencyUtil;
-
 public class Employee extends Person {
 
     private String function;
@@ -25,10 +23,6 @@ public class Employee extends Person {
         return salary;
     }
 
-    public String getSalaryBrazilianFormat() {
-        return CurrencyUtil.formatToBrazilianCurrency(salary);
-    }
-
     public void setFunction(String function) {
         this.function = function;
     }
@@ -40,10 +34,5 @@ public class Employee extends Person {
     @Override
     public String toString() {
         return "Employee [name=" + getName() + ", birthDate=" + getBirthDate() + ", function=" + function + ", salary=" + salary + "]";
-    }
-
-    public Boolean isAdult() {
-        int adultAge = 18;
-        return getBirthDate().isBefore(LocalDate.now().minusYears(adultAge));
     }
 }
